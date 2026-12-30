@@ -1,5 +1,5 @@
 
-## ⚙️ Camada Configs
+## ⚙️ Camada Configs:
 
 Responsável por centralizar as configurações gerais do projeto, armazenando parâmetros, variáveis de ambiente, caminhos de diretórios e demais definições necessárias para a execução dos processos.
 
