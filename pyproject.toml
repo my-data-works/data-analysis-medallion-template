@@ -1,0 +1,22 @@
+[project]
+name = "data-analysis-medallion-template"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+authors = [
+    { name = "Deezinn", email = "developer.andrelz@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+data-analysis-medallion-template = "data_analysis_medallion_template:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
