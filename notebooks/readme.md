@@ -1,5 +1,5 @@
 
-## 📓 Camada Notebooks
+## 📓 Camada Notebooks:
 
 A camada de notebooks será dividida em **4 etapas principais**, organizando o processo de extração, análise, tratamento e exploração dos dados.
 
