@@ -1,5 +1,5 @@
 
-## ⚙️ Camada Utils
+## ⚙️ Camada Utils:
 
 A camada Utils será responsável por armazenar funções, classes e módulos reutilizáveis que serão utilizados ao longo dos notebooks (`.ipynb`), evitando duplicação de código e facilitando a manutenção do projeto.
 
