@@ -1,5 +1,5 @@
 
-## 🗄️ Camada Data
+## 🗄️ Camada Data:
 
 Responsável por armazenar todos os arquivos gerados ou utilizados durante o projeto, como `CSV`, `Parquet` e `SQL`, seguindo a arquitetura Medalhão, dividida em três camadas:
 
