@@ -1,5 +1,5 @@
 
-## 🗂️ Camada Metadata
+## 🗂️ Camada Metadata:
 
 A camada Metadata será responsável por centralizar todas as informações descritivas, estruturais e contextuais relacionadas à API e aos dados utilizados no projeto.
 
